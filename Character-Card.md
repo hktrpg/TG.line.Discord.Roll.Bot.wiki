@@ -1,5 +1,5 @@
 # HKTRPG角色卡
-## 範例開始
+## 新角色卡範例
 
 .char add name[Sad]~
 
@@ -9,7 +9,14 @@ roll[投擲:cc 80 投擲;鬥毆: cc 50;魔法:1D4+[[1+{HP}]];小刀:1D4+{db}]~
 
 notes[筆記:這是測試,請試試在群組輸入 .char use sad;心靈支柱: 無]~  
 
-範例結束
+
+## 群組使用範例 
+.char use sad  
+.ch 鬥毆  
+.ch HP +3 MP 6 san -10 筆記  
+.ch set 護甲 3  
+.ch set 護甲  
+dr .ch 魔法  
 
 ## 指令
 ### .char
@@ -19,7 +26,7 @@ notes[筆記:這是測試,請試試在群組輸入 .char use sad;心靈支柱: �
 .char use 角色卡名字 - 可以在該群組中使用指定角色卡  
 .char nonuse - 可以在該群組中取消使用角色卡  
 .char delete 角色卡名字 - 可以刪除指定角色卡  
-### .ch 功能
+###   .ch 功能
 在群組中使用.char use 指定角色卡後, 就可以啟動角色卡功能  
 .ch set 項目名稱 新內容  直接更改內容  
 .ch show - 顯示角色卡的state 和roll 內容  
