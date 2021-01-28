@@ -45,6 +45,8 @@ notes 是用來儲存數據, 以後可以查看 如 .ch 筆記
 .ch set 護甲 3  
 .ch set 護甲  
 .ch HP +3 MP 6 san -10 筆記  
+.ch HP +3d6
+.ch hp *3/2 
 .ch 鬥毆  
 dr .ch 魔法  
 -----範例-----
